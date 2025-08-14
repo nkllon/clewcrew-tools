@@ -55,6 +55,12 @@ test = [
 [project.scripts]
 clewcrew-tools = "clewcrew_tools.cli:main"
 
+[project.urls]
+Homepage = "https://github.com/nkllon/clewcrew-tools"
+Documentation = "https://github.com/nkllon/clewcrew-tools#readme"
+Repository = "https://github.com/nkllon/clewcrew-tools.git"
+Issues = "https://github.com/nkllon/clewcrew-tools/issues"
+
 [tool.hatch.build.targets.wheel]
 packages = ["src/clewcrew_tools"]
 
